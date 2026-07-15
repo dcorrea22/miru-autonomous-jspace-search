@@ -1,0 +1,8 @@
+# Artefatos de execução do notebook / notebook run artifacts
+miru_autonomous_jspace_search_checkpoint.json
+miru_autonomous_jspace_search_checkpoint.jsonl
+miru_autonomous_jspace_search_result.json
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
